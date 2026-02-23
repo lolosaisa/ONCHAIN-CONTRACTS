@@ -25,6 +25,7 @@ contract NFTReceipt is ERC721URIStorage, Ownable, Pausable {
         uint256 timestamp;   // block.timestamp when minted
     }
 
+
     // tokenId => Receipt
     mapping(uint256 => Receipt) private _receipts;
 
